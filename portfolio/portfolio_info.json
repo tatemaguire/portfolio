@@ -1,19 +1,5 @@
 [
     {
-        "title": "Drum Break Generator",
-        "img_src": "./assets/drum_break_generator.png",
-        "img_link": "https://tatemaguire.github.io/DrumBreakGeneratorWebsite/",
-        "img_caption": "A tool for music producers.",
-        "description": "A drum pattern generation tool made in C++ that can be accessed through the website linked on the image above. Using a custom class for representing MIDI patterns, I implemented writing binary MIDI files according the MIDI file specifications. I also iterated on a generation algorithm to create satisfying and consistent results."
-    },
-    {
-        "title": "Tiny Renderer",
-        "img_src": "./assets/tiny_renderer_output.png",
-        "img_link": "https://github.com/tatemaguire/tinyrenderer",
-        "img_caption": "3D model rendered using my Tiny Renderer.",
-        "description": "Tiny Renderer is a 3D rendering API that I implemented in C++. I used Bresenham's line algorithm and Barycentric coordinates to draw lines and triangles on screen with UV texture mapping and flat shading. I also designed and implemented a Matrix class to use for calculating perspective projection."
-    },
-    {
         "title": "Pink Yellow Swaparoni",
         "img_src": "./assets/pink_yellow_swaparoni.png",
         "img_link": "https://tatemaguire.itch.io/pys",
@@ -26,5 +12,19 @@
         "img_link": "https://tatemaguire.itch.io/ghost",
         "img_caption": "Click the image to play!",
         "description": "Ghost is a puzzle game I made for the week-long Uni Game Jam 2025. I made it using Pico-8, a fantasy retro console with strict limitations. I made a custom particle system that reacts to player movement in unique ways. This particle system was inspiration for the background of this page!"
+    },
+    {
+        "title": "Drum Break Generator",
+        "img_src": "./assets/drum_break_generator.png",
+        "img_link": "https://tatemaguire.github.io/DrumBreakGeneratorWebsite/",
+        "img_caption": "A tool for music producers.",
+        "description": "A drum pattern generation tool made in C++ that can be accessed through the website linked on the image above. Using a custom class for representing MIDI patterns, I implemented writing binary MIDI files according the MIDI file specifications. I also iterated on a generation algorithm to create satisfying and consistent results."
+    },
+    {
+        "title": "Tiny Renderer",
+        "img_src": "./assets/tiny_renderer_output.png",
+        "img_link": "https://github.com/tatemaguire/tinyrenderer",
+        "img_caption": "3D model rendered using my Tiny Renderer.",
+        "description": "Tiny Renderer is a 3D rendering API that I implemented in C++. I used Bresenham's line algorithm and Barycentric coordinates to draw lines and triangles on screen with UV texture mapping and flat shading. I also designed and implemented a Matrix class to use for calculating perspective projection."
     }
 ]
