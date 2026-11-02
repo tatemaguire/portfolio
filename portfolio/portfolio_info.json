@@ -1,34 +1,34 @@
 [
     {
-        "title": "Lamplight",
+        "title": "Lamplight (2026)",
         "img_src": "./assets/lamplight.png",
         "img_link": "https://tatemaguire.itch.io/lamplight",
         "img_caption": "Click the image to play!",
         "description": "Lamplight is a adventure-puzzle game I made with a team of friends for the Brackey's Game Jam. I worked on gameplay programming and writing, designing logical puzzles and iterating through playtests. Along with the character controller and dialogue, I worked on programming a lot of the UI in the game. You play as a detective trying to unravel the mystery behind a brutal murder. Trust no one."
     },
     {
-        "title": "Pink Yellow Swaparoni",
+        "title": "Pink Yellow Swaparoni (2026)",
         "img_src": "./assets/pink_yellow_swaparoni.png",
         "img_link": "https://tatemaguire.itch.io/pys",
         "img_caption": "Click the image to play!",
         "description": "Pink Yellow Swaparoni is a 2D metroidvania/platformer I made that started as a school project but quickly turned into a passion project. I designed it, programmed movement mechanics and particles, and synthesized sound effects. To make level editing easier, I created a special tilemap parser to separate the tilemap into parallel pink and yellow worlds."
     },
     {
-        "title": "Ghost",
+        "title": "Ghost (2025)",
         "img_src": "./assets/ghost.p8.png",
         "img_link": "https://tatemaguire.itch.io/ghost",
         "img_caption": "Click the image to play!",
         "description": "Ghost is a puzzle game I made for the week-long Uni Game Jam 2025. I made it using Pico-8, a fantasy retro console with strict limitations. I made a custom particle system that reacts to player movement in unique ways. This particle system was inspiration for the background of this page!"
     },
     {
-        "title": "Drum Break Generator",
+        "title": "Drum Break Generator (2026)",
         "img_src": "./assets/drum_break_generator.png",
         "img_link": "https://tatemaguire.github.io/DrumBreakGeneratorWebsite/",
         "img_caption": "A tool for music producers.",
         "description": "A drum pattern generation tool made in C++ that can be accessed through the website linked on the image above. Using a custom class for representing MIDI patterns, I implemented writing binary MIDI files according the MIDI file specifications. I also iterated on a generation algorithm to create satisfying and consistent results."
     },
     {
-        "title": "Tiny Renderer",
+        "title": "Tiny Renderer (2025)",
         "img_src": "./assets/tiny_renderer_output.png",
         "img_link": "https://github.com/tatemaguire/tinyrenderer",
         "img_caption": "3D model rendered using my Tiny Renderer.",

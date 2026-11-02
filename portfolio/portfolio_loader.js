@@ -9,7 +9,7 @@ function make_project_div(project) {
 
     let anchor_img = document.createElement("img");
     anchor_img.src = project.img_src;
-    anchor_img.style = "width: 60%;";
+    anchor_img.style = "width: 50%;";
     anchor.appendChild(anchor_img);
 
     let caption = document.createElement("p");
