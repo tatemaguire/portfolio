@@ -1,5 +1,12 @@
 [
     {
+        "title": "Lamplight",
+        "img_src": "./assets/lamplight.png",
+        "img_link": "https://tatemaguire.itch.io/lamplight",
+        "img_caption": "Click the image to play!",
+        "description": "Lamplight is a adventure-puzzle game I made with a team of friends for the Brackey's Game Jam. I worked on gameplay programming and writing, designing logical puzzles and iterating through playtests. Along with the character controller and dialogue, I worked on programming a lot of the UI in the game. You play as a detective trying to unravel the mystery behind a brutal murder. Trust no one."
+    },
+    {
         "title": "Pink Yellow Swaparoni",
         "img_src": "./assets/pink_yellow_swaparoni.png",
         "img_link": "https://tatemaguire.itch.io/pys",
